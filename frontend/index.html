@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Strength Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Password Strength Analyzer</h1>
+
+    <input type="password" id="password" placeholder="Enter Password">
+
+    <button onclick="togglePassword()">Show</button>
+
+    <div class="strength-meter">
+        <div id="strength-bar"></div>
+    </div>
+
+    <p id="strength-text"></p>
+
+    <ul id="suggestions"></ul>
+
+    <button onclick="generatePassword()">
+        Generate Strong Password
+    </button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
